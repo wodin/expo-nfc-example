@@ -28,7 +28,11 @@
         "backgroundColor": "#FFFFFF"
       },
       "package": "com.example.nfcrewriter",
-      "newArchEnabled": true
+      "newArchEnabled": true,
+      "androidNavigationBar": {
+        "enforceContrast": true
+      },
+      "predictiveBackGestureEnabled": true
     },
     "web": {
       "favicon": "./assets/favicon.png"
