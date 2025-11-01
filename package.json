@@ -13,6 +13,7 @@
     "@react-navigation/stack": "^7.2.4",
     "eventemitter3": "^5.0.1",
     "expo": "~54.0.0",
+    "expo-build-properties": "~1.1.0",
     "expo-dev-client": "~6.0.5",
     "react": "19.1.0",
     "react-native": "0.81.4",
