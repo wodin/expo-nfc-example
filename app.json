@@ -3,6 +3,7 @@
     "name": "NfcReWriter",
     "slug": "nfcrewriter",
     "version": "0.0.14",
+    "sdkVersion": "54.0.0",
     "orientation": "portrait",
     "icon": "./images/nfc-rewriter-icon.png",
     "splash": {
